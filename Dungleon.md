@@ -1,5 +1,10 @@
 ## Constrained guesses
 
+- `MBCFS`🧙‍♀️🦇💰🐸💀
+
+```
+```
+
 - `MGCFS`🧙‍♀️👺💰🐸💀
 
 ```
@@ -33,6 +38,11 @@ Average: 3.6312729498164016
 ```
 
 ## Unconstrained guesses
+
+- `ZGCFS`🧟👺💰🐸💀
+
+```
+```
 
 - `ZBCFS`🧟🦇💰🐸💀
 
