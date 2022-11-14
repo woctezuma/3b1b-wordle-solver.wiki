@@ -16,17 +16,20 @@ Total guesses: 11605
 Average: 3.5511015911872703
 ```
 
+- `MOCFS`🧙‍♀️👹💰🐸💀
+
+```
+Distribution: [1, 65, 1492, 1476, 229, 5]
+Total guesses: 11686
+Average: 3.575887392900857
+```
+
 - `ZNCFS`🧟👿💰🐸💀
 
 ```
 Distribution: [1, 26, 1399, 1596, 243, 3]
 Total guesses: 11867
 Average: 3.6312729498164016
-```
-
-- `MOCFS`🧙‍♀️👹💰🐸💀
-
-```
 ```
 
 ## Unconstrained guesses
