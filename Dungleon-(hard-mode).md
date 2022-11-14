@@ -61,9 +61,15 @@ Average: 3.7319461444308444
 - `CEBSF`💰🟡🦇💀🐸
 
 ```
+Distribution: [0, 115, 1314, 1243, 452, 135, 9]
+Total guesses: 12277
+Average: 3.7567319461444306
 ```
 
 - `EFCBS`🟡🐸💰🦇💀
 
 ```
+Distribution: [0, 118, 1307, 1231, 457, 142, 13]
+Total guesses: 12309
+Average: 3.7665238678090573
 ```
