@@ -22,20 +22,20 @@
 
 ## Unconstrained guesses
 
-- `ZOCFS`🧟👹💰🐸💀
-
-```
-Distribution: [0, 73, 1614, 1396, 185]
-Total guesses: 11497
-Average: 3.5180538555691556
-```
-
 - `ZBCFS`🧟🦇💰🐸💀
 
 ```
 Distribution: [0, 64, 1631, 1436, 137]
 Total guesses: 11450
 Average: 3.503671970624235
+```
+
+- `ZOCFS`🧟👹💰🐸💀
+
+```
+Distribution: [0, 73, 1614, 1396, 185]
+Total guesses: 11497
+Average: 3.5180538555691556
 ```
 
 - `CEBSF`💰🟡🦇💀🐸
