@@ -45,6 +45,9 @@ Average: 3.978580171358629
 - `ZBCFS`🧟🦇💰🐸💀
 
 ```
+Distribution: [0, 160, 1344, 1150, 463, 131, 20]
+Total guesses: 12193
+Average: 3.731028151774786
 ```
 
 - `ZOCFS`🧟👹💰🐸💀
