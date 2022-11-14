@@ -27,12 +27,6 @@
 
 ## Unconstrained guesses
 
-- `ZGCFS`🧟👺💰🐸💀
-
-```
-TODO (currently not part of the allowed guesses for some reason)
-```
-
 - `ZBCFS`🧟🦇💰🐸💀
 
 ```
