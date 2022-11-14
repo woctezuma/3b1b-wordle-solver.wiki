@@ -1,10 +1,5 @@
 ## Constrained guesses
 
-- `MBCFS`🧙‍♀️🦇💰🐸💀
-
-```
-```
-
 - `MGCFS`🧙‍♀️👺💰🐸💀
 
 ```
@@ -19,6 +14,14 @@ Average: 3.546511627906977
 Distribution: [1, 60, 1525, 1504, 175, 3]
 Total guesses: 11605
 Average: 3.5511015911872703
+```
+
+- `MBCFS`🧙‍♀️🦇💰🐸💀
+
+```
+Distribution: [1, 61, 1521, 1464, 214, 7]
+Total guesses: 11654
+Average: 3.5660954712362303
 ```
 
 - `MOCFS`🧙‍♀️👹💰🐸💀
