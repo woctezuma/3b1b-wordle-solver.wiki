@@ -35,6 +35,9 @@ Average: 3.7637698898408813
 - `ZNCFS`🧟👿💰🐸💀
 
 ```
+Distribution: [1, 118, 1087, 1183, 567, 252, 55, 5]
+Total guesses: 13002
+Average: 3.978580171358629
 ```
 
 ## Unconstrained guesses
