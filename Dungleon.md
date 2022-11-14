@@ -1,5 +1,21 @@
 ## Constrained guesses
 
+- `VZCFS`👨‍🌾🧟💰🐸💀
+
+```
+Distribution: [1, 60, 1525, 1504, 175, 3]
+Total guesses: 11605
+Average: 3.5511015911872703
+```
+
+- `ZNCFS`🧟👿💰🐸💀
+
+```
+Distribution: [1, 26, 1399, 1596, 243, 3]
+Total guesses: 11867
+Average: 3.6312729498164016
+```
+
 - `MGCFS`🧙‍♀️👺💰🐸💀
 
 ```
@@ -8,19 +24,6 @@
 - `MOCFS`🧙‍♀️👹💰🐸💀
 
 ```
-```
-
-- `ZNCFS`🧟👿💰🐸💀
-
-```
-```
-
-- `VZCFS`👨‍🌾🧟💰🐸💀
-
-```
-Distribution: [1, 60, 1525, 1504, 175, 3]
-Total guesses: 11605
-Average: 3.5511015911872703
 ```
 
 ## Unconstrained guesses
