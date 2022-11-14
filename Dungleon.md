@@ -42,12 +42,6 @@ Average: 3.6312729498164016
 
 ## Unconstrained guesses
 
-- `ZGCFS`🧟👺💰🐸💀
-
-```
-TODO (currently not part of the allowed guesses for some reason)
-```
-
 - `ZBCFS`🧟🦇💰🐸💀
 
 ```
