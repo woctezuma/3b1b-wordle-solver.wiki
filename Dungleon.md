@@ -25,6 +25,9 @@
 - `ZOCFS`🧟👹💰🐸💀
 
 ```
+Distribution: [0, 73, 1614, 1396, 185]
+Total guesses: 11497
+Average: 3.5180538555691556
 ```
 
 - `ZBCFS`🧟🦇💰🐸💀
