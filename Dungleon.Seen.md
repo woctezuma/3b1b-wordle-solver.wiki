@@ -25,7 +25,7 @@
 
 ## Unconstrained guesses
 
-- `AWOCS`
+- `AWOCS`🏹🤺👹💰💀
 
 ```
 !python simulations.py --game-name dungleon
@@ -50,7 +50,7 @@ Average: 3.1091370558375635
 This results in the same first guess. However, this is too slow to benchmark.
 ```
 
-- `CEBSF`
+- `CEBSF`💰🟡🦇💀🐸
 
 ```
 !python simulations.py --game-name dungleon --flat-dist
