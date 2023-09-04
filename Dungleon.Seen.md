@@ -1,24 +1,17 @@
 ## Constrained guesses
 
-- `TODO`
+- `AMTOF`🏹🧙‍♀️🤡👹🐸
 
 ```
 ```
 
-
-- `TODO`
+```
+```
 
 ```
 ```
 
-
-- `TODO`
-
-```
-```
-
-
-- `TODO`
+- `AVCSS`🏹👨‍🌾💰💀💀
 
 ```
 ```
