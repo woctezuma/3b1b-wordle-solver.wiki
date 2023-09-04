@@ -1,6 +1,6 @@
 ## Constrained guesses
 
-- `AMTOF`
+- `AMTOF`🏹🧙‍♀️🤡👹🐸
 
 ```
 !python simulations.py --game-name dungleon --hard-mode
@@ -26,7 +26,7 @@ Total guesses: 1278
 Average: 3.2436548223350252
 ```
 
-- `AVCSS`
+- `AVCSS`🏹👨‍🌾💰💀💀
 
 ```
 !python simulations.py --game-name dungleon --hard-mode --look-ahead
@@ -38,7 +38,7 @@ Average: 3.2893401015228427
 
 ## Unconstrained guesses
 
-- `AWOCS`
+- `AWOCS`🏹🤺👹💰💀
 
 ```
 !python simulations.py --game-name dungleon --hard-mode
@@ -62,7 +62,7 @@ Average: 3.1218274111675126
 This results in the same first guess. However, this is too slow to benchmark.
 ```
 
-- `CEBSF`
+- `CEBSF`💰🟡🦇💀🐸
 
 ```
 !python simulations.py --game-name dungleon --hard-mode --flat-dist
