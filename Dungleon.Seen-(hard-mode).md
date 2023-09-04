@@ -3,6 +3,14 @@
 - `AMTOF`
 
 ```
+!python simulations.py --game-name dungleon --hard-mode
+
+Distribution: [1, 68, 209, 75, 33, 8]
+Total guesses: 1277
+Average: 3.2411167512690353
+```
+
+```
 !python simulations.py --game-name dungleon --max-info --hard-mode
 
 Distribution: [1, 68, 209, 75, 33, 8]
