@@ -10,6 +10,14 @@ Total guesses: 1277
 Average: 3.2411167512690353
 ```
 
+```
+!python simulations.py --game-name dungleon --flat-dist --hard-mode
+
+Distribution: [1, 68, 209, 74, 34, 8]
+Total guesses: 1278
+Average: 3.2436548223350252
+```
+
 ## Unconstrained guesses
 
 - `AWOCS`
