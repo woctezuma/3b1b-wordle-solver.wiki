@@ -5,6 +5,14 @@
 - `AWOCS`
 
 ```
+!python simulations.py --game-name dungleon --hard-mode
+
+Distribution: [0, 78, 270, 44, 2]
+Total guesses: 1152
+Average: 2.9238578680203045
+```
+
+```
 !python simulations.py --game-name dungleon --hard-mode --max-info
 
 Distribution: [0, 27, 296, 67, 4]
@@ -14,14 +22,6 @@ Average: 3.1218274111675126
 
 ```
 !python simulations.py --game-name dungleon --hard-mode --look-ahead
-```
-
-```
-!python simulations.py --game-name dungleon --hard-mode
-
-Distribution: [0, 78, 270, 44, 2]
-Total guesses: 1152
-Average: 2.9238578680203045
 ```
 
 - `CEBSF`
