@@ -11,7 +11,7 @@ Average: 3.2411167512690353
 ```
 
 ```
-!python simulations.py --game-name dungleon --max-info --hard-mode
+!python simulations.py --game-name dungleon --hard-mode --max-info
 
 Distribution: [1, 68, 209, 75, 33, 8]
 Total guesses: 1277
@@ -19,11 +19,21 @@ Average: 3.2411167512690353
 ```
 
 ```
-!python simulations.py --game-name dungleon --flat-dist --hard-mode
+!python simulations.py --game-name dungleon --hard-mode --flat-dist
 
 Distribution: [1, 68, 209, 74, 34, 8]
 Total guesses: 1278
 Average: 3.2436548223350252
+```
+
+- `AVCSS`
+
+```
+!python simulations.py --game-name dungleon --hard-mode --look-ahead
+
+Distribution: [1, 68, 186, 102, 29, 8]
+Total guesses: 1296
+Average: 3.2893401015228427
 ```
 
 ## Unconstrained guesses
