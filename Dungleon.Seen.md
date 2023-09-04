@@ -31,6 +31,9 @@ Average: 3.1903553299492384
 ```
 !python simulations.py --game-name dungleon --look-ahead
 
+Distribution: [1, 53, 243, 83, 14]
+Total guesses: 1238
+Average: 3.1421319796954315
 ```
 
 ## Unconstrained guesses
