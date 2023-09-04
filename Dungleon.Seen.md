@@ -3,17 +3,34 @@
 - `AMTOF`🏹🧙‍♀️🤡👹🐸
 
 ```
+!python simulations.py --game-name dungleon
+
+Distribution: [1, 38, 301, 53, 1]
+Total guesses: 1197
+Average: 3.0380710659898478
 ```
 
 ```
+!python simulations.py --game-name dungleon --flat-dist
+
+Distribution: [1, 34, 304, 55]
+Total guesses: 1201
+Average: 3.048223350253807
 ```
 
 ```
+!python simulations.py --game-name dungleon --max-info
+
+Distribution: [1, 16, 284, 93]
+Total guesses: 1257
+Average: 3.1903553299492384
 ```
 
 - `AVCSS`🏹👨‍🌾💰💀💀
 
 ```
+!python simulations.py --game-name dungleon --look-ahead
+
 ```
 
 ## Unconstrained guesses
