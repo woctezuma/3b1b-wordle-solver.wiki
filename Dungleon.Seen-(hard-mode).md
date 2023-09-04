@@ -22,6 +22,8 @@ Average: 3.1218274111675126
 
 ```
 !python simulations.py --game-name dungleon --hard-mode --look-ahead
+
+This results in the same first guess. However, this is too slow to benchmark.
 ```
 
 - `CEBSF`
