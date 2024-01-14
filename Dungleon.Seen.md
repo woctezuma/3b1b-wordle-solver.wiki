@@ -1,3 +1,29 @@
+## Constrained guesses (again)
+
+For this section, the pattern matrix was computed from scratch.
+
+- ``
+
+```
+!python simulations.py --game-name dungleon
+```
+
+```
+!python simulations.py --game-name dungleon --max-info
+```
+
+- ``
+
+```
+!python simulations.py --game-name dungleon --flat-dist
+```
+
+- ``
+
+```
+!python simulations.py --game-name dungleon --look-ahead
+```
+
 ## Constrained guesses
 
 - `AMTOF`🏹🧙‍♀️🤡👹🐸
