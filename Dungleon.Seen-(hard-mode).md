@@ -76,37 +76,37 @@ Distribution: [1, 63, 238, 87, 5]
 Total guesses: 1214
 ```
 
-- `AWGOC`
+- `AWGOC`🏹🤺👺👹💰
 ```
 Distribution: [1, 75, 212, 101, 5]
 Total guesses: 1216
 ```
 
-- `AWGCO`
+- `AWGCO`🏹🤺👺💰👹
 ```
 Distribution: [1, 71, 219, 99, 4]
 Total guesses: 1216
 ```
 
-- `AWOCG`
+- `AWOCG`🏹🤺👹💰👺
 ```
 Distribution: [1, 71, 217, 101, 4]
 Total guesses: 1218
 ```
 
-- `AWOGC`
+- `AWOGC`🏹🤺👹👺💰
 ```
 Distribution: [1, 73, 213, 102, 5]
 Total guesses: 1219
 ```
 
-- `MACFG`
+- `MACFG`🧙‍♀️🏹💰🐸👺
 ```
 Distribution: [1, 61, 236, 91, 5]
 Total guesses: 1220
 ```
 
-- `WSGCO`
+- `WSGCO`🤺💀👺💰👹
 ```
 Distribution: [1, 70, 222, 90, 11]
 Total guesses: 1222
