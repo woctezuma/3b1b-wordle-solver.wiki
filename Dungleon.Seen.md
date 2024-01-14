@@ -1,5 +1,3 @@
-# In January 2024
-
 ## Constrained guesses (again)
 
 For this section, the pattern matrix was computed from scratch.
@@ -51,8 +49,6 @@ Distribution: [1, 53, 263, 70, 7]
 Total guesses: 1211
 Average: 3.0736040609137056
 ```
-
-# Originally
 
 ## Constrained guesses
 
