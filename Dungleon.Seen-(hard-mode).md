@@ -50,7 +50,7 @@ Total guesses: 1213
 Average: 3.0786802030456855
 ```
 
-### The top-10 first guesses
+### The top first guesses
 
 In summary:
 1. `MACFO`🧙‍♀️🏹💰🐸👹
