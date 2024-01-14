@@ -40,6 +40,16 @@ Total guesses: 1325
 Average: 3.3629441624365484
 ```
 
+- `MGFSC`🧙‍♀️👺🐸💀💰
+
+```
+!python simulations.py --game-name dungleon --hard-mode --first-guess MGFSC
+
+Distribution: [1, 56, 256, 73, 8]
+Total guesses: 1213
+Average: 3.0786802030456855
+```
+
 ## Constrained guesses
 
 - `AMTOF`🏹🧙‍♀️🤡👹🐸
