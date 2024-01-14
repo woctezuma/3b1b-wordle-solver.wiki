@@ -52,6 +52,19 @@ Average: 3.0786802030456855
 
 ### The top-10 first guesses
 
+In summary:
+1. `MACFO`🧙‍♀️🏹💰🐸👹
+1. `AWSCX`🏹🤺💀💰🧙‍♂️
+1. `MGFSC`🧙‍♀️👺🐸💀💰
+1. `MACOF`🧙‍♀️🏹💰👹🐸
+1. `AWGOC`🏹🤺👺👹💰
+1. `AWGCO`🏹🤺👺💰👹
+1. `AWOCG`🏹🤺👹💰👺
+1. `AWOGC`🏹🤺👹👺💰
+1. `MACFG`🧙‍♀️🏹💰🐸👺
+1. `WSGCO`🤺💀👺💰👹
+
+In details:
 - `MACFO`🧙‍♀️🏹💰🐸👹
 ```
 Distribution: [1, 66, 236, 86, 5]
