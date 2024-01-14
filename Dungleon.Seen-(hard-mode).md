@@ -1,5 +1,47 @@
 ## Constrained guesses
 
+For this section, the pattern matrix was computed from scratch.
+
+- `AWSCX`
+
+```
+!python simulations.py --game-name dungleon --hard-mode
+
+Distribution: [1, 67, 233, 87, 6]
+Total guesses: 1212
+Average: 3.0761421319796955
+```
+
+```
+!python simulations.py --game-name dungleon --hard-mode --max-info
+
+Distribution: [1, 67, 233, 87, 6]
+Total guesses: 1212
+Average: 3.0761421319796955
+```
+
+- `AWGOC`
+
+```
+!python simulations.py --game-name dungleon --hard-mode --flat-dist
+
+Distribution: [1, 75, 212, 99, 7]
+Total guesses: 1218
+Average: 3.0913705583756346
+```
+
+- `MACFO`
+
+```
+!python simulations.py --game-name dungleon --hard-mode --look-ahead
+
+Distribution: [1, 66, 174, 101, 46, 6]
+Total guesses: 1325
+Average: 3.3629441624365484
+```
+
+## Constrained guesses
+
 - `AMTOF`🏹🧙‍♀️🤡👹🐸
 
 ```
