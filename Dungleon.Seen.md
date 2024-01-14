@@ -2,20 +2,32 @@
 
 For this section, the pattern matrix was computed from scratch.
 
-- ``
+- `AWSCX`
 
 ```
 !python simulations.py --game-name dungleon
+
+Distribution: [1, 58, 252, 78, 5]
+Total guesses: 1210
+Average: 3.0710659898477157
 ```
 
 ```
 !python simulations.py --game-name dungleon --max-info
+
+Distribution: [1, 26, 242, 119, 6]
+Total guesses: 1285
+Average: 3.261421319796954
 ```
 
-- ``
+- `AWGOC`
 
 ```
 !python simulations.py --game-name dungleon --flat-dist
+
+Distribution: [1, 70, 219, 100, 4]
+Total guesses: 1218
+Average: 3.0913705583756346
 ```
 
 - ``
