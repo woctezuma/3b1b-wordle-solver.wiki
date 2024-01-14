@@ -55,13 +55,13 @@ Average: 3.0786802030456855
 In summary:
 1. `MACFO`🧙‍♀️🏹💰🐸👹
 1. `AWSCX`🏹🤺💀💰🧙‍♂️
-1. `MGFSC`🧙‍♀️👺🐸💀💰 (average<3.08)
+1. `MGFSC`🧙‍♀️👺🐸💀💰 (average<3.08) ⬅️ no 🏹 🤯
 1. `MACOF`🧙‍♀️🏹💰👹🐸 (average>3.08)
 1. `AWGOC`🏹🤺👺👹💰
 1. `AWGCO`🏹🤺👺💰👹 (average<3.09)
 1. `AWOCG`🏹🤺👹💰👺 (average>3.09)
 1. `AWOGC`🏹🤺👹👺💰
-1. `MACFG`🧙‍♀️🏹💰🐸👺 (average<3.10)
+1. `MACFG`🧙‍♀️🏹💰🐸👺 (average<3.10) ⬅️ no 🏹 🤯
 1. `WSGCO`🤺💀👺💰👹 (average>3.10)
 1. `AWSGO`🏹🤺💀👺👹
 1. `AWSOG`🏹🤺💀👹👺
