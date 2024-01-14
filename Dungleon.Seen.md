@@ -30,7 +30,7 @@ Total guesses: 1218
 Average: 3.0913705583756346
 ```
 
-- ``
+- `MACFO`🧙‍♀️🏹💰🐸👹
 
 ```
 !python simulations.py --game-name dungleon --look-ahead
