@@ -58,11 +58,11 @@ In summary:
 1. `MGFSC`🧙‍♀️👺🐸💀💰
 1. `MACOF`🧙‍♀️🏹💰👹🐸
 1. `AWGOC`🏹🤺👺👹💰
-1. `AWGCO`🏹🤺👺💰👹
-1. `AWOCG`🏹🤺👹💰👺
+1. `AWGCO`🏹🤺👺💰👹 (average<3.09)
+1. `AWOCG`🏹🤺👹💰👺 (average>3.09)
 1. `AWOGC`🏹🤺👹👺💰
-1. `MACFG`🧙‍♀️🏹💰🐸👺 (average<3.1)
-1. `WSGCO`🤺💀👺💰👹 (average>3.1)
+1. `MACFG`🧙‍♀️🏹💰🐸👺 (average<3.10)
+1. `WSGCO`🤺💀👺💰👹 (average>3.10)
 1. `AWSGO`🏹🤺💀👺👹
 1. `AWSOG`🏹🤺💀👹👺
 1. `AMFSO`🏹🧙‍♀️🐸💀👹
