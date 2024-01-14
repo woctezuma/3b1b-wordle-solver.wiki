@@ -2,7 +2,7 @@
 
 For this section, the pattern matrix was computed from scratch.
 
-- `AWSCX`
+- `AWSCX`🏹🤺💀💰🧙‍♂️
 
 ```
 !python simulations.py --game-name dungleon
@@ -20,7 +20,7 @@ Total guesses: 1285
 Average: 3.261421319796954
 ```
 
-- `AWGOC`
+- `AWGOC`🏹🤺👺👹💰
 
 ```
 !python simulations.py --game-name dungleon --flat-dist
