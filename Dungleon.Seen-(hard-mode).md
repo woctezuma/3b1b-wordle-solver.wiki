@@ -1,4 +1,4 @@
-## Constrained guesses
+## Constrained guesses (again)
 
 For this section, the pattern matrix was computed from scratch.
 
