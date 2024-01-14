@@ -52,25 +52,25 @@ Average: 3.0786802030456855
 
 ### The top-10 first guesses
 
-- `MACFO`
+- `MACFO`🧙‍♀️🏹💰🐸👹
 ```
 Distribution: [1, 66, 236, 86, 5]
 Total guesses: 1210
 ```
 
-- `AWSCX`
+- `AWSCX`🏹🤺💀💰🧙‍♂️
 ```
 Distribution: [1, 67, 233, 87, 6]
 Total guesses: 1212
 ```
 
-- `MGFSC`
+- `MGFSC`🧙‍♀️👺🐸💀💰
 ```
 Distribution: [1, 56, 256, 73, 8]
 Total guesses: 1213
 ```
 
-- `MACOF`
+- `MACOF`🧙‍♀️🏹💰👹🐸
 ```
 Distribution: [1, 63, 238, 87, 5]
 Total guesses: 1214
