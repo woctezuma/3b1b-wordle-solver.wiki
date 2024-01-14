@@ -52,7 +52,65 @@ Average: 3.0786802030456855
 
 ### The top-10 first guesses
 
-TODO
+- `MACFO`
+```
+Distribution: [1, 66, 236, 86, 5]
+Total guesses: 1210
+```
+
+- `AWSCX`
+```
+Distribution: [1, 67, 233, 87, 6]
+Total guesses: 1212
+```
+
+- `MGFSC`
+```
+Distribution: [1, 56, 256, 73, 8]
+Total guesses: 1213
+```
+
+- `MACOF`
+```
+Distribution: [1, 63, 238, 87, 5]
+Total guesses: 1214
+```
+
+- `AWGOC`
+```
+Distribution: [1, 75, 212, 101, 5]
+Total guesses: 1216
+```
+
+- `AWGCO`
+```
+Distribution: [1, 71, 219, 99, 4]
+Total guesses: 1216
+```
+
+- `AWOCG`
+```
+Distribution: [1, 71, 217, 101, 4]
+Total guesses: 1218
+```
+
+- `AWOGC`
+```
+Distribution: [1, 73, 213, 102, 5]
+Total guesses: 1219
+```
+
+- `MACFG`
+```
+Distribution: [1, 61, 236, 91, 5]
+Total guesses: 1220
+```
+
+- `WSGCO`
+```
+Distribution: [1, 70, 222, 90, 11]
+Total guesses: 1222
+```
 
 ## Constrained guesses
 
