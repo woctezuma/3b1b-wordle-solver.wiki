@@ -63,6 +63,9 @@ In summary:
 1. `AWOGC`🏹🤺👹👺💰
 1. `MACFG`🧙‍♀️🏹💰🐸👺
 1. `WSGCO`🤺💀👺💰👹
+1. `AWSGO`🏹🤺💀👺👹
+1. `AWSOG`🏹🤺💀👹👺
+1. `AMFSO`🏹🧙‍♀️🐸💀👹
 
 In details:
 - `MACFO`🧙‍♀️🏹💰🐸👹
@@ -122,6 +125,24 @@ Total guesses: 1220
 - `WSGCO`🤺💀👺💰👹
 ```
 Distribution: [1, 70, 222, 90, 11]
+Total guesses: 1222
+```
+
+- `AWSGO`🏹🤺💀👺👹
+```
+Distribution: [1, 65, 228, 93, 7]
+Total guesses: 1222
+```
+
+- `AWSOG`🏹🤺💀👹👺
+```
+Distribution: [1, 65, 228, 93, 7]
+Total guesses: 1222
+```
+
+- `AMFSO`🏹🧙‍♀️🐸💀👹
+```
+Distribution: [1, 58, 241, 88, 6]
 Total guesses: 1222
 ```
 
